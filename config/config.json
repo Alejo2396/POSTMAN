@@ -1,0 +1,9 @@
+{
+  "development": {
+    "username": "adso",
+    "password": "123456",
+    "database": "ejercicio_postman",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  }
+}
